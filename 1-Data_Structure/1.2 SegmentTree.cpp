@@ -1,8 +1,5 @@
 #include <bits/stdc++.h>
 using namespace std;
-#define mid ((lx + rx) / 2)
-#define LF (2 * x + 1)
-#define RT (2 * x + 2)
 
 struct Node{
     int sum;
@@ -12,6 +9,9 @@ struct Node{
 };
 
 struct SegmentTree{
+#define mid ((lx + rx) / 2)
+#define LF (2 * x + 1)
+#define RT (2 * x + 2)
     int n;
     vector<Node> seg;
 
